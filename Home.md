@@ -47,6 +47,7 @@ Las herramientas empleadas incluyen:
 ## Estructura de directorios:
 
 bmp/
+
 ├─ IMAGES/           
 ├─ OUTIMAGES/        
 ├─ funciones.c       
