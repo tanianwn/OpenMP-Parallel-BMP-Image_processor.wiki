@@ -142,31 +142,6 @@ Se requiere acceso a la terminal para los siguientes pasos:
 * El experimento debe repetirse varias veces para obtener tiempos consistentes.
 
 
-## Especificaciones del Sistema
-
----
-* **Lenguaje de Programación:** **C**
-* **Paralelización:** **OpenMP** (Open Multi-Processing)
-* **Formatos Soportados:** **BMP 24 bits** (formato descomprimido)
-
-### Requisitos de Hardware y Software
-
-| Categoría | Especificación |
-| :--- | :--- |
-| **Sistema Operativo** | Recomendado: **Linux** (ej. Ubuntu), **macOS** o **Windows** con entorno de desarrollo como MSYS2/MinGW. |
-| **Arquitectura** | **CPU multinúcleo** (multicore), esencial para la paralelización. |
-| **Compilador** | **GCC** (GNU Compiler Collection) con soporte para la bandera de compilación `-fopenmp`. |
-
-### Librerías Utilizadas
-
-El proyecto requiere la inclusión de las siguientes librerías:
-
-* **OpenMP** (para la gestión de hilos y paralelización).
-* **Librerías estándar de C:**
-    * `stdio.h` (manejo de entrada/salida)
-    * `stdlib.h` (utilidades generales, asignación de memoria)
-    * `string.h` (manejo de cadenas y *buffers* de memoria)
-
 ### Especificaciones del Sistema
  
 - **Lenguaje de programación:** C
