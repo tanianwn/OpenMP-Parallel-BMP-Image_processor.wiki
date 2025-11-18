@@ -44,10 +44,11 @@ Las herramientas empleadas incluyen:
 - Código en repositorio con documentación. 
 
 ---
-Estructura de directorios:
+## Estructura de directorios:
+
 bmp/
-├── IMAGES/           
-├── OUTIMAGES/        
-├── funciones.c       
-├── funciones.h       
-└── main.c
+├─ IMAGES/           
+├─ OUTIMAGES/        
+├─ funciones.c       
+├─ funciones.h       
+└─ main.c
