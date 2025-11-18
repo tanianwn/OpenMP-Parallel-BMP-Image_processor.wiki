@@ -1,8 +1,6 @@
-# Metodología
-
 ---
 
-### Diseño de la Solución Propuesta
+## Diseño de la Solución Propuesta
 
 #### **Objetivo**
 
