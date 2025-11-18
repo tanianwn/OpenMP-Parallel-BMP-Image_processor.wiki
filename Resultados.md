@@ -1,0 +1,47 @@
+### Comparación de resultados esperados vs. obtenidos
+
+El comportamiento esperado del sistema era que la versión paralelizada con OpenMP **redujera notablemente el tiempo de procesamiento** al aumentar el número de hilos.  
+Sin embargo, durante las pruebas ocurrió lo siguiente:
+
+- Con **30 hilos**, el tiempo de ejecución fue aproximadamente **5656.60 segundos**.  
+- Al aumentar a **100 hilos**, el tiempo se mantuvo prácticamente igual.  
+- Incluso con **1000 hilos**, el tiempo seguía rondando los **5600 segundos**, sin variaciones significativas.
+
+Estos resultados sugieren que el procesador utilizado (un **Intel**) no está aprovechando de manera óptima un número muy elevado de hilos para este tipo de tarea.  
+Se espera que, con un procesador más orientado a la paralelización masiva (por ejemplo, **AMD Ryzen con mayor número de núcleos reales**), el rendimiento mejore y la escalabilidad sea más evidente.
+
+Aun así, **las 30 imágenes fueron procesadas correctamente**, y la funcionalidad del sistema se conserva.
+
+**Ejemplos del reusultado obtenido**  
+
+![WhatsApp Image 2025-11-18 at 17 40 05](https://github.com/user-attachments/assets/2c1524a3-69a2-42f9-89c1-4c6949b02666)
+
+
+---
+
+### Errores de medición y calibración
+Durante el análisis se identificaron varias fuentes de error que pueden afectar los resultados:
+
+- Variaciones en la **carga del sistema** durante las pruebas.  
+- Diferencias entre el número de hilos solicitados y los que el sistema realmente asigna.  
+- **Overhead de gestión de hilos** cuando la imagen es pequeña.  
+- Tiempo de **lectura/escritura del archivo BMP**, que puede influir si no se separa del tiempo de procesamiento interno.
+
+**Medidas aplicadas para mejorar la precisión:**
+
+- Promediar múltiples ejecuciones.  
+- Ejecutar las pruebas en un entorno con **baja actividad del sistema**.  
+- Ajustar el número de hilos al **tamaño real de la carga** y a la arquitectura del CPU.
+
+
+---
+
+### Condiciones del experimento
+Las pruebas se realizan bajo las siguientes condiciones:
+
+- CPU multinúcleo con soporte para paralelización.  
+- Imágenes BMP con resolución mayor a 2000 pixeles en largo y ancho.  
+- Mismo tipo de procesamiento aplicado en todas las ejecuciones.  
+- Tiempo medido exclusivamente con `omp_get_wtime()`.  
+- Mínimo de **5 pruebas por configuración** (número de hilos) para obtener valores consistentes.
+
