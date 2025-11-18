@@ -100,6 +100,7 @@ Los resultados del sistema se presentan en forma de archivos procesados y métri
 3.  El sistema debería disponer de **múltiples núcleos** (cores) para poder observar y medir mejoras significativas en el tiempo de ejecución gracias a la paralelización.
 4.  Las imágenes de entrada deben estar estrictamente en formato **BMP descomprimido** (específicamente, de **24 bits** de profundidad de color).
 5.  Se requiere acceso a la terminal para los siguientes pasos:
+
        * **Compilación del Proyecto con OpenMP:**
        ```bash
        gcc main.c funciones.c -o programa -fopenmp
