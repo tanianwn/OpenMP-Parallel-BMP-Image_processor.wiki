@@ -1,10 +1,10 @@
 ---
 
-## Diseño de la Solución Propuesta
+# Diseño de la Solución Propuesta
 
-#### **Objetivo**
+####**Objetivo**
 
-La solución fue diseñada con el objetivo de **procesar imágenes BMP** mediante técnicas de **paralelización usando OpenMP**, optimizando el tiempo de ejecución al distribuir el trabajo entre **múltiples hilos**.
+La solución fue diseñada con el objetivo de **procesar imágenes BMP mediante técnicas de **paralelización usando OpenMP**, optimizando el tiempo de ejecución al distribuir el trabajo entre **múltiples hilos**.
 
 El sistema permite cargar imágenes, aplicar transformaciones específicas (como inversión de color, escala de grises o filtros básicos) y comparar los tiempos de ejecución serial vs. paralelo, evaluando el impacto de la paralelización en el rendimiento.
 ---
