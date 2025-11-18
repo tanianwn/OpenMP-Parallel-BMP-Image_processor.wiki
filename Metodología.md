@@ -6,7 +6,7 @@
 
 La solución fue diseñada con el objetivo de procesar imágenes BMP mediante técnicas de **paralelización usando OpenMP**, optimizando el tiempo de ejecución al distribuir el trabajo entre **múltiples hilos**.
 
-El sistema permite cargar imágenes, aplicar transformaciones específicas (como inversión de color, escala de grises o filtros básicos) y comparar los tiempos de ejecución serial vs. paralelo, evaluando el impacto de la paralelización en el rendimiento.
+El sistema permite cargar imágenes, aplicar transformaciones específicas (como inversión de color, escala de grises, etc) y analizar el tiempo de ejecución en paralelo, evaluando el impacto de la paralelización en el rendimiento.
 
 ---
 ## Metodología Utilizada
@@ -16,7 +16,7 @@ La metodología utilizada para este proyecto fue la siguiente:
 #### **Preparación del entorno de trabajo**
 
 1.  Se configuró un entorno de desarrollo en **C** con soporte para **OpenMP**.
-2.  Se verificó que el compilador utilizado (como **gcc**) estuviera correctamente instalado y tuviera soporte para la bandera de compilación `-fopenmp`.
+2.  Se verificó que el compilador utilizado (**gcc**) estuviera correctamente instalado y tuviera soporte para la bandera de compilación `-fopenmp`.
 3.  Se preparó una estructura de carpetas para manejar los siguientes componentes:
     * **Código fuente** (`.c`, `.h`)
     * **Imágenes de entrada** en formato **BMP**
@@ -25,32 +25,26 @@ La metodología utilizada para este proyecto fue la siguiente:
 
 ### Lectura y Validación de Imágenes BMP
 
-Se implementó una función encargada de abrir archivos **.bmp**, leer sus cabeceras y realizar las siguientes validaciones clave:
-
-* **Tamaño del archivo**
-* **Dimensiones** (ancho y alto)
-* **Profundidad de color**
-
+Se implementó una función encargada de abrir archivos **.bmp**, leer sus cabeceras y realizar las funciones correspondientes.
 Se almacenaron los datos de la imagen en una estructura manejable para el procesamiento paralelo.
 
 ---
 
 ### Diseño de Funciones de Procesamiento
 
-* Se desarrollaron funciones modulares para aplicar las transformaciones deseadas a la imagen.
+* Se desarrollaron funciones para aplicar las transformaciones deseadas a la imagen.
 
 * Cada función se dividió en **bloques paralelizables**, operando principalmente sobre:
     * Arreglos de píxeles
     * Secciones independientes de la imagen
-* El diseño asegura la **ausencia de *race conditions***, ya que cada hilo trabaja en **regiones de datos separadas** e independientes.
+* El diseño asegura la ausencia de **race conditions**, ya que cada hilo trabaja en **regiones de datos separadas** e independientes.
 
 ---
 
 ### Paralelización con OpenMP
 
-Se utilizaron directivas de OpenMP (`#pragma omp parallel for`) para distribuír los trabajos en los hlos
+* Se utilizaron directivas de OpenMP (`#pragma omp parallel for`) para distribuír los trabajos en los hlos
 
-* Se añadieron directivas OpenMP (`#pragma omp parallel for`) para distribuir el trabajo entre los hilos del sistema.
 * Se determinó qué secciones debían paralelizarse basándose en:
     * Independencia de datos
     * Tamaño del trabajo
@@ -82,7 +76,7 @@ Se diseñó un sistema de medición usando:
 
 Las entradas necesarias para la ejecución del sistema provienen de dos fuentes principales: los archivos de procesamiento y los parámetros definidos
 
-* **Archivos de Imagen BMP:** Ubicados en la **carpeta de entrada** (input) designada.
+* **Archivos de Imagen BMP:** Ubicados en la **carpeta de entrada** designada.
 * **Tipo de procesamiento:** Define la operación a aplicar (e.g., filtro, inversión de color, escala de grises, etc).
 * **Número de hilos:** Se especifica cuántos hilos utilizará OpenMP para la ejecución paralela.
 
@@ -103,7 +97,7 @@ Los resultados del sistema se presentan en forma de archivos procesados y métri
 
 1.  Contar con un compilador que soporte la especificación OpenMP.
 2.  Ejecutar el programa en un sistema operativo que soporte **multiprocesamiento**.
-3.  El sistema debería disponer de **múltiples núcleos** (CPU cores) para poder observar y medir mejoras significativas en el tiempo de ejecución gracias a la paralelización.
+3.  El sistema debería disponer de **múltiples núcleos** (cores) para poder observar y medir mejoras significativas en el tiempo de ejecución gracias a la paralelización.
 4.  Las imágenes de entrada deben estar estrictamente en formato **BMP descomprimido** (específicamente, de **24 bits** de profundidad de color).
 5.  Se requiere acceso a la terminal para los siguientes pasos:
        * **Compilación del Proyecto con OpenMP:**
@@ -114,16 +108,12 @@ Los resultados del sistema se presentan en forma de archivos procesados y métri
        ```bash
        ./programa
        ```
-6.   El sistema debe disponer de múltiples núcleos para observar mejoras en tiempo.
-
-7.   El experimento debe repetirse varias veces para obtener tiempos consistentes.
-
 
 ### Especificaciones del Sistema
  
 - **Lenguaje de programación:** C
 - **Paralelización:** OpenMP
-- **Sistema Operativo recomendado:** Linux (Ubuntu), macOS o Windows con MSYS2/MinGW
+- **Sistema Operativo recomendado:** Linux (Ubuntu), macOS o Windows con MinGW
 - **Arquitectura recomendada:** CPU multinúcleo
 - **Formatos soportados:** BMP 24 bits
 - **Compilador:** GCC con soporte para -fopenmp
