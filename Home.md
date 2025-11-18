@@ -45,9 +45,9 @@ Las herramientas empleadas incluyen:
 
 ---
 Estructura de directorios:
-  - bmp/
-    - IMAGES/ # Imágenes de entrada
-    - OUTIMAGES/ # Imágenes procesadas de salida
-    - funciones.c # funciones y código principal
-    - funciones.h # declaración de las funciones usadas
-    - main.c # programa principal
+bmp/
+├── IMAGES/           
+├── OUTIMAGES/        
+├── funciones.c       
+├── funciones.h       
+└── main.c
