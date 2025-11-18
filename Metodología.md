@@ -108,11 +108,11 @@ Los resultados del sistema se presentan en forma de archivos procesados y métri
 5.  Se requiere acceso a la terminal para los siguientes pasos:
        * **Compilación del Proyecto con OpenMP:**
        ```bash
-       gcc -fopenmp main.c funciones.c -o image_processor
+       gcc main.c funciones.c -o programa -fopenmp
        ```
-       * **Ejecución del Programa:**
+       * **Ejecución del programa:**
        ```bash
-       ./image_processor imagen.bmp salida.bmp
+       ./programa
        ```
 6.   El sistema debe disponer de múltiples núcleos para observar mejoras en tiempo.
 
