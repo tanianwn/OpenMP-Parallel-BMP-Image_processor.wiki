@@ -22,13 +22,7 @@ Las herramientas empleadas incluyen:
 - **OpenMP** para paralelizar la ejecución mediante *sections* y tareas.   
 - **GCC** como compilador con soporte para `-fopenmp`.  
 - Imágenes **BMP** como archivos de entrada y salida.
-- Estructura de directorios:
-bmp/
-├── IMAGES/           # Imágenes de entrada
-├── OUTIMAGES/        # Imágenes procesadas de salida
-├── funciones.c       # Implementación de funciones y código principal
-├── funciones.h       # Declaración de las funciones usadas
-└── main.c            # Programa principal
+
 ---
 
 ## Elementos que garantizan los resultados esperados
