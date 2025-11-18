@@ -40,5 +40,14 @@ Las herramientas empleadas incluyen:
 - Funcionamiento del programa.  
 - Organización de directorios y archivos del proyecto.  
 - Capturas de la salida generada por el programa.  
-- Capturas del tiempos de ejecución.    
+- Capturas del tiempo de ejecución total.    
 - Código en repositorio con documentación. 
+
+---
+Estructura de directorios:
+  - bmp/
+    - IMAGES/ # Imágenes de entrada
+    - OUTIMAGES/ # Imágenes procesadas de salida
+    - funciones.c # funciones y código principal
+    - funciones.h # declaración de las funciones usadas
+    - main.c # programa principal
