@@ -48,7 +48,7 @@ Las herramientas empleadas incluyen:
 
 bmp/
 
-├─ IMAGES/           
+├─ BMPIMAGES/           
 ├─ OUTIMAGES/        
 ├─ funciones.c       
 ├─ funciones.h       
