@@ -15,10 +15,6 @@ Aun así, **las 30 imágenes fueron procesadas correctamente**, y la funcionalid
 **Ejemplos del reusultado obtenido**  
 
 ![WhatsApp Image 2025-11-18 at 17 40 05](https://github.com/user-attachments/assets/2c1524a3-69a2-42f9-89c1-4c6949b02666)
-[03_grey_inv_03.bmp](https://github.com/user-attachments/files/23615786/03_grey_inv_03.bmp)
-[gray_03.bmp](https://github.com/user-attachments/files/23615789/gray_03.bmp)
-[gray_vertical_03.bmp](https://github.com/user-attachments/files/23615790/gray_vertical_03.bmp)
-[img_color_blur_03.bmp](https://github.com/user-attachments/files/23615791/img_color_blur_03.bmp)
 
 ---
 ### Errores de medición y calibración
