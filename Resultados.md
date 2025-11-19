@@ -12,7 +12,7 @@ Se espera que, con un procesador más orientado a la paralelización masiva (por
 
 Aun así, **las 30 imágenes fueron procesadas correctamente**, y la funcionalidad del sistema se conserva.
 
-**Ejemplos del reusultado obtenido**  
+**Ejemplo con reusultado obtenido**  
 
 ![WhatsApp Image 2025-11-18 at 17 40 05](https://github.com/user-attachments/assets/2c1524a3-69a2-42f9-89c1-4c6949b02666)
 
