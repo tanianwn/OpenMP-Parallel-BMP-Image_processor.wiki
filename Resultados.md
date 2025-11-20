@@ -66,6 +66,10 @@ En conjunto, estos factores hacen que ```color_blur``` **sea la etapa más costo
 
  
 > **imagenes convertidas a JPEG con fines demostrativos**
+---
+## Limitaciones de las pruebas realizadas
+
+Cabe aclarar que los resultados obtenidos,en cuanto a tiempo, no representan una comparación óptima del rendimiento, ya que el procesador no ejecutó el paralelismo de la forma esperada y esto afectó directamente los tiempos registrados. Además, la cantidad de pruebas realizadas fue limitada debido a las restricciones de tiempo y recursos disponibles, por lo que no se generó un conjunto más amplio de mediciones que permitiera un análisis más robusto.
 
 ---
 ### Errores de medición y calibración
