@@ -16,11 +16,11 @@ Cada transformación está encapsulada en funciones separadas, y el procesamient
 
 # Marco Teórico
 
-## ¿Qué es una imagen de gran formato? 
+### ¿Qué es una imagen de gran formato? 
 
 Una imagen de gran formato es un archivo digital con una resolución significativamente alta, esto significa un gran cantidad de píxeles que deben ser procesados de manera individual. Este tipo de imágenes requiere más memoria, mayor ancho de banda y un tiempo de procesamiento considerable debido al volumen de datos que contienen. En el contexto de este proyecto, trabajar con imágenes de gran formato resulta especialmente relevante porque amplifica el costo computacional de operaciones como el desenfoque. 
 
-## ¿cómo funcionan las librerías con respecto a malloc?
+### ¿Cómo funcionan las librerías con respecto a malloc?
 
 En C, cuando una librería o una función necesita trabajar con datos cuyo tamaño no se conoce en tiempo de compilación (como una imagen, un grafo, un buffer, etc.), utiliza ```malloc()``` para reservar memoria dinámica en el heap. En este caso las funciones reciben o generan un puntero que apunta a ese bloque de memoria, lo usan internamente para almacenar los datos que procesan y luego lo devuelven o lo modifican.
 
