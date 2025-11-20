@@ -62,7 +62,8 @@ Se almacenaron los datos de la imagen en una estructura manejable para el proces
 El número de hilos se determina de acuerdo con la configuración indicada en el programa; en este caso, se utiliza ```omp_set_num_threads()``` para establecer cuántos hilos se desean crear. Se realizan pruebas con diferentes cantidades de hilos para **determinar cuál configuración ofrece el mejor rendimiento**. 
 
 Hablando de un ámbito general el número real de hilos de ejecución también depende de las capacidades del procesador: 
-*** Cuántos núcleos físicos tiene y cuántos hilos por hardware puede manejar.*** 
+**Cuántos núcleos físicos tiene y cuántos hilos por hardware puede manejar.** 
+
 Si se solicitan más hilos de los que el CPU soporta, OpenMP los crea, pero no se obtiene mayor velocidad porque los hilos “compiten” por el mismo recurso. El número de hilos depende tanto de lo que se especifique en el código como del tamaño y capacidad del CPU.
 
 ---
