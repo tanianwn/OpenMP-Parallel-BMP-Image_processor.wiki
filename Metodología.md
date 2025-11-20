@@ -111,8 +111,6 @@ Se diseñó un sistema de medición usando:
 
 ## Entradas y Salidas
 
----
-
 ### Entradas
 
 Las entradas necesarias para la ejecución del sistema provienen de dos fuentes principales: los archivos de procesamiento y los parámetros definidos
@@ -121,7 +119,6 @@ Las entradas necesarias para la ejecución del sistema provienen de dos fuentes 
 * **Tipo de procesamiento:** Define la operación a aplicar (e.g., filtro, inversión de color, escala de grises, etc).
 * **Número de hilos:** Se especifica cuántos hilos utilizará OpenMP para la ejecución paralela.
 
----
 
 ### Salidas
 
