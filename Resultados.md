@@ -23,10 +23,9 @@ Sin embargo, durante las pruebas ocurrió lo siguiente:
 - Al aumentar a **100 hilos**, el tiempo se mantuvo prácticamente igual.  
 - Incluso con **1000 hilos**, el tiempo seguía rondando los **5600 segundos**, sin variaciones significativas.
 
-Estos resultados sugieren que el procesador utilizado (un **Intel**) no está aprovechando de manera óptima un número muy elevado de hilos para este tipo de tarea.  
-Se espera que, con un procesador más orientado a la paralelización masiva (por ejemplo, **AMD Ryzen con mayor número de núcleos reales**), el rendimiento mejore y la escalabilidad sea más evidente.
+Estos resultados sugieren o se infiere que el procesador utilizado (un **Intel**) no está aprovechando de manera óptima un número muy elevado de hilos para este tipo de tarea. Esto quiere decir que el paralelismo no se ejecuta de buena manera en este procesador, sin embargo, **las 30 imágenes fueron procesadas correctamente**, y la funcionalidad del sistema se conserva.
 
-Aun así, **las 30 imágenes fueron procesadas correctamente**, y la funcionalidad del sistema se conserva.
+Se espera que, con un procesador más orientado a la paralelización (por ejemplo, **AMD Ryzen con mayor número de núcleos reales**), el rendimiento mejore y la escalabilidad sea más evidente.
 
 **Ejemplo con reusultado obtenido**  
 
