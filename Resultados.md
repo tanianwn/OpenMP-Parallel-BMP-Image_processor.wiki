@@ -49,7 +49,7 @@ En conjunto, estos factores hacen que ```color_blur``` **sea la etapa más costo
 **Ejemplo con reusultado obtenido**  
 
 ![WhatsApp Image 2025-11-18 at 17 40 05](https://github.com/user-attachments/assets/2c1524a3-69a2-42f9-89c1-4c6949b02666)
-<p align="center"><em>Figura 1. Ejemplo de la salida en terminal de una ejecución.</em></p>
+<p align="center"><em>Figura 1. Ejemplo de la salida en terminal de una ejecución con 30 hilos.</em></p>
 
 ![WhatsApp Image 2025-11-18 at 18 15 01](https://github.com/user-attachments/assets/92802f1e-6969-48da-820b-12d86e63531e)
 <p align="center"><em>Figura 2. Imagen resultante del procesamiento con <code>color_blur</code>.</em></p>
