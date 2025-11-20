@@ -17,6 +17,7 @@ Cada transformación está encapsulada en funciones separadas, y el procesamient
 # Marco Teórico
 
 En descripción: ¿qué es una imagen de gran formato? ¿cómo funcionan las librerías con respecto a malloc?
+
 ---
 
 ## Herramientas empleadas
