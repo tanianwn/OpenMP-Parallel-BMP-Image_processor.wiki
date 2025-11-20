@@ -1,3 +1,19 @@
+### Características del equipo
+
+| Característica        | Detalle                                   |
+|-----------------------|--------------------------------------------|
+| Modelo                | HP EliteBook 1040 G4                       |
+| Procesador            | Intel® Core™ i7-7600U × 4 (2 núcleos / 4 hilos) |
+| Memoria RAM           | 16.0 GiB                                   |
+| Disco                 | 512.1 GB SSD                               |
+| Gráficos              | Intel® HD Graphics 620                     |
+| Sistema Operativo     | Ubuntu 24.04.3 LTS                         |
+| Kernel                | Linux 6.14.0-35-generic                    |
+| GNOME                 | Versión 46                                 |
+| Firmware              | P96 Ver. 01.34                             |
+| Arquitectura          | 64 bits                                    |
+
+
 ### Comparación de resultados esperados vs. obtenidos
 
 El comportamiento esperado del sistema era que la versión paralelizada con OpenMP **redujera notablemente el tiempo de procesamiento** al aumentar el número de hilos.  
