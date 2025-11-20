@@ -52,9 +52,34 @@ Se almacenaron los datos de la imagen en una estructura manejable para el proces
 
 ### Paralelismo a nivel de tareas y no de datos
 
+Se elige el **paralelismo a nivel de tareas** mediante `sections` ya que:
+
+* El programa procesa **muchas imágenes diferentes al mismo tiempo**, lo que implica un procesamiento mayor. 
+* Cada **imagen completa constituye una tarea independiente**.
+* Cada imagen pasa por su propia secuencia de procesamiento (funciones: `inv_ing`, `to_gray`, `invert_vertical`, `color_blur`).
+
+###  Beneficios de este enfoque
+
+Esto permite:
+
+1.  Procesar cada imagen de forma **completamente independiente**.
+2.  Ejecutar muchas imágenes en **paralelo sin depender** entre ellas.
+3.  Mantener dentro de cada tarea (el procesamiento de una imagen), el **paralelismo a nivel de datos** en los bucles internos de las funciones individuales (mediante `parallel for`).
 
 
-### Partes críticas de la paralelización en el reporte o en el código
+### Partes críticas de la paralelización
+
+Las partes donde se aplica la paralelización se muestran en cada función, dentro de sus bucles internos, mediante directivas como:
+
+- `#pragma omp parallel for`
+- `#pragma omp parallel for collapse(2)`
+
+Y a nivel de tareas en el archivo principal:
+
+- `#pragma omp parallel`
+- `#pragma omp sections`
+- `#pragma omp section`
+
 
 ---
 ## Hilos de Ejecución 
@@ -64,7 +89,7 @@ El número de hilos se determina de acuerdo con la configuración indicada en el
 Hablando de un ámbito general el número real de hilos de ejecución también depende de las capacidades del procesador: 
 **Cuántos núcleos físicos tiene y cuántos hilos por hardware puede manejar.** 
 
-Si se solicitan más hilos de los que el CPU soporta, OpenMP los crea, pero no se obtiene mayor velocidad porque los hilos “compiten” por el mismo recurso. El número de hilos depende tanto de lo que se especifique en el código como del tamaño y capacidad del CPU.
+Si se solicitan más hilos de los que el CPU soporta, OpenMP los crea, pero no se obtiene mayor velocidad porque los hilos “compiten” por el mismo recurso. El número de hilos depende tanto de lo que se especifique en código como del tamaño y capacidad del CPU.
 
 ---
 
