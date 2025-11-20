@@ -1,5 +1,5 @@
 
-### Condiciones del experimento
+## Condiciones del experimento
 Las pruebas se realizan bajo las siguientes condiciones:
  
 - Imágenes BMP con resolución mayor a 2000 pixeles en largo y ancho.  
