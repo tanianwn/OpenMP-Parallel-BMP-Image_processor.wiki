@@ -58,11 +58,11 @@ En conjunto, estos factores hacen que ```color_blur``` **sea la etapa más costo
 <p align="center"><em>Figura 3. Imagen convertida a escala de grises con <code>to_gray()</code>.</em></p>
 
 ![WhatsApp Image 2025-11-18 at 18 13 13](https://github.com/user-attachments/assets/a6eef18d-f58e-453e-b71d-02872419cfd8)
-<p align="center"><em>Figura 4. Resultado del procesamiento con <code>inv_ing()</code>.</em></p>
+<p align="center"><em>Figura 4. Imagen invertida verticalmente usando <code>invert_vertical()</code>.</em></p>
 
 
 ![WhatsApp Image 2025-11-18 at 18 12 24](https://github.com/user-attachments/assets/ebeb986a-0e0e-4458-993d-fc6da0bfea7b)
-<p align="center"><em>Figura 5. Imagen invertida verticalmente usando <code>invert_vertical()</code>.</em></p>
+<p align="center"><em>Figura 5. Resultado del procesamiento con <code>inv_ing()</code>.</em></p>
 
  
 > **imagenes convertidas a JPEG con fines demostrativos**
