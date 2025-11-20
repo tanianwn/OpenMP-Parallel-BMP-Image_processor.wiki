@@ -157,7 +157,7 @@ Los resultados del sistema se presentan en forma de archivos procesados y métri
 - **Paralelización:** OpenMP
 - **Sistema Operativo recomendado:** Linux (Ubuntu), macOS o Windows con MinGW
 - **Arquitectura recomendada:** CPU multinúcleo
-- **Formatos soportados:** BMP 24 bits
+- **Formatos soportados:** BMP 
 - **Compilador:** GCC con soporte para -fopenmp
 - **Librerías utilizadas:**
    - OpenMP
