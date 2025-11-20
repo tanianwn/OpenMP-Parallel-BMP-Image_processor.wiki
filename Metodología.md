@@ -50,6 +50,16 @@ Se almacenaron los datos de la imagen en una estructura manejable para el proces
     * Tamaño del trabajo
     * Costo de crear y sincronizar hilos)
 
+### Paralelismo a nivel de tareas y no de datos
+
+
+### Partes críticas de la paralelización en el reporte o en el código
+
+---
+## Hilos de Ejecución 
+
+¿qué determina el número de hilos de ejecución?
+
 ---
 
 ### Control y Medición del Tiempo
