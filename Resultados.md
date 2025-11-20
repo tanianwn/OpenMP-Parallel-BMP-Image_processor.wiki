@@ -24,12 +24,12 @@ Las pruebas se realizan bajo las siguientes condiciones:
 
 ---
 
-### Comparación de resultados esperados vs. obtenidos
+## Comparación de resultados esperados vs. obtenidos
 
 El comportamiento esperado del sistema era que la versión paralelizada con OpenMP **redujera notablemente el tiempo de procesamiento** al aumentar el número de hilos.  
 Sin embargo, durante las pruebas ocurrió lo siguiente:
 
-## Tiempos de ejecución según número de hilos
+### Tiempos de ejecución según número de hilos
 
 | Número de hilos | Tiempo de ejecución (segundos) |
 |-----------------|--------------------------------|
@@ -82,7 +82,7 @@ En conjunto, estos factores hacen que ```color_blur``` **sea la etapa más costo
 Cabe aclarar que los resultados obtenidos,en cuanto a tiempo, no representan una comparación óptima del rendimiento, ya que el procesador no ejecutó el paralelismo de la forma esperada y esto afectó directamente los tiempos registrados. Además, la cantidad de pruebas realizadas fue limitada debido a las restricciones de tiempo y recursos disponibles, por lo que no se generó un conjunto más amplio de mediciones que permitiera un análisis más robusto.
 
 ---
-### Errores de medición y calibración
+## Errores de medición y calibración
 Durante el análisis se identificaron varias fuentes de error que pueden afectar los resultados:
 
 - Variaciones en la **carga del sistema** durante las pruebas.  
