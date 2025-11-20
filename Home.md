@@ -24,7 +24,7 @@ Una imagen de gran formato es un archivo digital con una resolución significati
 
 En C, cuando una librería o una función necesita trabajar con datos cuyo tamaño no se conoce en tiempo de compilación (como una imagen, un grafo, un buffer, etc.), utiliza ```malloc()``` para reservar memoria dinámica en el heap. En este caso las funciones reciben o generan un puntero que apunta a ese bloque de memoria, lo usan internamente para almacenar los datos que procesan y luego lo devuelven o lo modifican.
 
-Las funciones, piden a ```malloc()``` un espacio del tamaño requerido y operan sobre él. Una vez que la función termina su trabajo, el programa principal, o la librería, debe liberar ese espacio con free(), porque malloc() nunca libera memoria automáticamente.
+Las funciones, piden a ```malloc()``` un espacio del tamaño requerido y operan sobre él. Una vez que la función termina, el programa principal, o la librería, debe liberar ese espacio con ```free()```, porque malloc() nunca libera memoria automáticamente.
 
 ---
 
