@@ -49,18 +49,19 @@ En conjunto, estos factores hacen que ```color_blur``` **sea la etapa más costo
 **Ejemplo con reusultado obtenido**  
 
 ![WhatsApp Image 2025-11-18 at 17 40 05](https://github.com/user-attachments/assets/2c1524a3-69a2-42f9-89c1-4c6949b02666)
+<p align="center"><em>Figura 1. Ejemplo de la salida en terminal de una ejecución.</em></p>
 
 ![WhatsApp Image 2025-11-18 at 18 15 01](https://github.com/user-attachments/assets/92802f1e-6969-48da-820b-12d86e63531e)
 <p align="center"><em>Figura 1. Imagen resultante del procesamiento con <code>color_blur</code>.</em></p>
 
 ![WhatsApp Image 2025-11-18 at 18 14 33](https://github.com/user-attachments/assets/aa539675-5dd7-49d5-baec-808233e6cf3a)
-<p align="center"><em>Figura 1. Descripción o pie de imagen.</em></p>
+<p align="center"><em>Figura 2. Imagen convertida a escala de grises con <code>to_gray()</code> declarada en <code>funciones.h</code>.</em></p>
 
 ![WhatsApp Image 2025-11-18 at 18 13 13](https://github.com/user-attachments/assets/a6eef18d-f58e-453e-b71d-02872419cfd8)
-<p align="center"><em>Figura 1. Descripción o pie de imagen.</em></p>
+<p align="center"><em>Figura 3. Imagen invertida verticalmente usando <code>invert_vertical()</code> declarada en <code>funciones.h</code>.</em></p>
 
 ![WhatsApp Image 2025-11-18 at 18 12 24](https://github.com/user-attachments/assets/ebeb986a-0e0e-4458-993d-fc6da0bfea7b)
-<p align="center"><em>Figura 1. Descripción o pie de imagen.</em></p>
+<p align="center"><em>Figura X. Resultado del procesamiento con <code>inv_ing()</code> declarada en <code>funciones.h</code>.</em></p>
 
  
 > **imagenes convertidas a JPEG con fines demostrativos**
