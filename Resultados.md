@@ -19,6 +19,15 @@
 El comportamiento esperado del sistema era que la versión paralelizada con OpenMP **redujera notablemente el tiempo de procesamiento** al aumentar el número de hilos.  
 Sin embargo, durante las pruebas ocurrió lo siguiente:
 
+## Tiempos de ejecución según número de hilos
+
+| Número de hilos | Tiempo de ejecución (segundos) |
+|-----------------|--------------------------------|
+| 30 hilos        | 5656.60 s                      |
+| 100 hilos       | 5600.65 s                      |
+| 1000 hilos      | 5735.45 s                      |
+
+
 - Con **30 hilos**, el tiempo de ejecución fue aproximadamente **5656.60 segundos**.  
 - Al aumentar a **100 hilos**, el tiempo se mantuvo prácticamente igual.  
 - Incluso con **1000 hilos**, el tiempo seguía rondando los **5600 segundos**, sin variaciones significativas.
@@ -26,6 +35,16 @@ Sin embargo, durante las pruebas ocurrió lo siguiente:
 Estos resultados sugieren o se infiere que el procesador utilizado (un **Intel**) no está aprovechando de manera óptima un número muy elevado de hilos para este tipo de tarea. Esto quiere decir que el paralelismo no se ejecuta de buena manera en este procesador, sin embargo, **las 30 imágenes fueron procesadas correctamente**, y la funcionalidad del sistema se conserva.
 
 Se espera que, con un procesador más orientado a la paralelización (por ejemplo, **AMD Ryzen con mayor número de núcleos reales**), el rendimiento mejore y la escalabilidad sea más evidente.
+
+Por el otro lado, se observó que el tiempo de ejecución **incrementa notablemente** al llegar al procesamiento de ```color_blur```.  
+Esto se debe a que esta operación requiere:
+
+- **Más accesos a memoria**, ya que cada píxel necesita leer varios valores vecinos.  
+- **Mayor carga computacional**, al aplicar un filtro que combina múltiples valores por píxel.  
+- **Sincronización adicional entre hilos**, lo que introduce esperas y reduce el paralelismo efectivo.
+
+En conjunto, estos factores hacen que ```color_blur``` **sea la etapa más costosa del programa**. 
+
 
 **Ejemplo con reusultado obtenido**  
 
